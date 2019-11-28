@@ -1,11 +1,13 @@
 [Here](https://github.com/Tautulli/Tautulli-Wiki/wiki/Installation) is the link to the original Tautulli installation Guide. 
 
-This fork requires Python 3.5 or higher. Some changes to the installation process are required in support of Python 3.
+### This fork requires Python 3.5 or higher. Some changes to the installation process are required in support of Python 3.
 
-## Operating Systems:
+---
+### Operating Systems:
 - [Windows](#Windows)
 - [Linux](#Linux)
 
+---
 ## Windows
 [Video installation guide by Byte My Bits](https://www.youtube.com/watch?v=G2m5UJqHYRs&feature=youtu.be) for Method 2.
 
