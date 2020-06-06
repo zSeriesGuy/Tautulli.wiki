@@ -2,6 +2,8 @@
 
 ### This fork requires Python 3.5 or higher. Some changes to the installation process are required in support of Python 3.
 
+### If you are upgrading a database from an original Tautulli codebase, please edit your config.ini and change git_user to zSeriesGuy. This is so that the updater will check this branch.
+
 ---
 ### Operating Systems:
 - [Windows](#Windows)
